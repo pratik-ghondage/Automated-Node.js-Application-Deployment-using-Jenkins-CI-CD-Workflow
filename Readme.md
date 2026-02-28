@@ -14,7 +14,7 @@ The workflow includes:
 ---
 
 ##  Architecture Overview
-![CI/CD Architecture](images/architecture.png)
+![CI/CD Architecture](images/Architecture.png)
 
 Developer → GitHub → Jenkins Master → Target Server → Live Application  
 
@@ -365,5 +365,6 @@ This project successfully demonstrates a complete DevOps CI/CD pipeline using:
 - Node.js  
 - PM2  
 - SSH-based secure deployment  
+
 
 Any new push to GitHub automatically updates the live application without manual intervention.
